@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that the system rejects login attempts with incorrect password","1","TC_LOGIN_003: Login with wrong password","","2025-10-05","passed","2025-10-05","TestLogin","test_login","",""
+"Verify that the system validates username field is not empty","2","TC_LOGIN_004: Login with blank username and correct password","","2025-10-05","passed","2025-10-05","TestLogin","test_login","",""
+"Verify that the system rejects login attempts with invalid username","2","TC_LOGIN_002: Login with wrong username","","2025-10-05","passed","2025-10-05","TestLogin","test_login","",""
+"Verify that the system locks the account after 5 consecutive failed login attempts","29","TC_LOGIN_006: Verify account lockout after multiple failed login attempts","","2025-10-05","failed","2025-10-05","TestLogin","test_login","",""
+"Verify that the system handles special characters in username appropriately","2","TC_LOGIN_005: Login with special characters in username","","2025-10-05","passed","2025-10-05","TestLogin","test_login","",""
+"Verify that a user can successfully log in with valid credentials","2","TC_LOGIN_001: Login with correct credentials","","2025-10-05","passed","2025-10-05","TestLogin","test_login","",""

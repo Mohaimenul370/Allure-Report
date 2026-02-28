@@ -1,0 +1,1 @@
+{'success': True, 'message': 'Login successful', 'redirect': '/dashboard'}
